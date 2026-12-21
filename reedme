@@ -1,0 +1,39 @@
+فارسی‌ساز / مود زبان Need for Speed Unbound
+
+این مود بر پایه زبان عربی بازی کار می‌کند و برای اجرا نیاز به Frosty Mod Manager مودشده دارد.
+
+پیش‌نیازهای اجباری و لینک دانلود:
+- بازی Need for Speed Unbound (با قابلیت تغییر زبان به عربی)
+- Frosty Mod Manager مودشده (Har Gabt) — حتماً جدیدترین نسخه و نسخه Har Gabt 1.0.7 باشد (نسخه‌های قدیمی باگ دارند):
+https://github.com/HarGabt/FrostyToolsuite
+- پلاگین FlammenwerferPlugin — حتماً نسخه مخصوص Har Gabt را دانلود کنید:
+https://github.com/shoushou1106/FlammenwerferPlugin_FrostyV1
+
+مراحل نصب:
+1. در Steam یا EA App زبان بازی را روی عربی (Arabic) قرار دهید.
+2. Frosty Mod Manager مودشده (نسخه 1.0.7) را دانلود و استخراج کنید.
+3. پلاگین FlammenwerferPlugin مخصوص نسخه Har Gabt را دانلود و جایگزین/اضافه کنید.
+4. بسیار مهم: فایل/پلاگین FsLocalizationPlugin را کاملاً از پوشه Frosty خارج کنید (حذف یا به جای دیگری منتقل کنید). وجود هم‌زمان آن با FlammenwerferPlugin باعث کرش می‌شود.
+5. فایل مود را داخل Frosty اضافه/فعال کرده و بازی را از طریق Frosty لانچ کنید تا بالا بیاید.
+
+اگر مشکلی، باگ یا خطایی در بازی دیدید، حتماً در بخش نظرات یا گزارش باگ اطلاع دهید.
+
+Need for Speed Unbound — Localization / Language Mod
+
+This mod relies on the Arabic game language and requires a modded Frosty Mod Manager.
+
+Mandatory Requirements & Download Links:
+- Need for Speed Unbound (with Arabic language available)
+- Modded Frosty Mod Manager (Har Gabt) — must be the latest version and Har Gabt v1.0.7 (older builds have bugs):
+https://github.com/HarGabt/FrostyToolsuite
+- FlammenwerferPlugin — make sure to download the build specifically for the Har Gabt version:
+https://github.com/shoushou1106/FlammenwerferPlugin_FrostyV1
+
+Installation Steps:
+1. Switch the game language to Arabic in Steam or EA App.
+2. Download and extract the modded Frosty Mod Manager (v1.0.7).
+3. Download and replace/add the FlammenwerferPlugin build made for the Har Gabt version.
+4. Important: Completely remove FsLocalizationPlugin out of the Frosty folder (delete it or move it elsewhere). Having it alongside FlammenwerferPlugin causes crashes.
+5. Load/enable the mod in Frosty and launch the game to boot into the modded build.
+
+If you encounter any issues, bugs, or errors in the game, please report them.
